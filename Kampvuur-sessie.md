@@ -1,0 +1,12 @@
+Wij hebben elkaar feedback gegeven door middel van een ‘kampvuur sessie’.
+
+Hier kwam het volgende uit tijdens de team vragen:
+
+1.	Hoe ging de samenwerking?
+Op locatie ging de samenwerking goed. Tevens toen 2 van 3 members ziek thuis waren was de communicatie af genomen. We wisten ook niet echt waar ieder individueel mee bezig was. De absenties werden niet altijd van tevoren gemeld.
+
+2.	Hebben we de doelen behaald die in ons teamcanvas staan?
+We hebben niet veel samengewerkt wat 1 van onze doelen was.
+
+3.	Wat zouden we de volgende keer beter willen doen als team?
+Communiceren en plannen.
