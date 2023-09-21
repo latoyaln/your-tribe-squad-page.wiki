@@ -1,4 +1,4 @@
-# Analyseren
+## # Analyseren
 
 Bij deze fase gingen wij als eerste de opdracht lezen zodat we wisten wat er te doen valt. Zo kwamen we achter wat teamcanvas inhoudt en hoe wij het moeten invullen. Aan het begin keken wij online naar andere teampagina's en die hadden we dan geplaatst in teamcanvas met de hele squad. Door te kijken naar de verschillende soorten designs hebben wij inspiriatie gekregen voor de schetsen die wij hebben gemaakt. 
 
