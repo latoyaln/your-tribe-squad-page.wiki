@@ -10,3 +10,23 @@ We hebben niet veel samengewerkt wat 1 van onze doelen was.
 
 3.	Wat zouden we de volgende keer beter willen doen als team?
 Communiceren en plannen.
+
+Hierbij de feedback die wij aan elkaar hebben gegeven:
+
+**Feedback aan Belkacem:**
+
+Tessa:  
+
+Latoya: Bij Belkacem ging het goed dat hij heeft geprobeerd iets te maken zonder echte kennis. Ook was zijn aanwezigheid/beschikbaarheid goed en proactief. Echter kon hij eerder voor hulp vragen met zijn code waardoor hij te langzaam werkte.
+
+**Feedback aan Tessa:**
+
+Belkacem: Tessa heeft goede inzicht waardoor ze van te voren al wist hoe ons website eruit zou moeten zien en dit ook duidelijk voor ons gemaakt. Wat minder goed ging is de communicatie toen ze ziek was.
+
+Latoya:
+
+**Feedback aan Latoya:**
+
+Belkacem: Latoya helpt andere teamleden altijd als zij om hulp vragen en heeft goed gewerkt aan de code. Toen Latoya ziek was kon zij wel vaker online aanwezig zijn om beter te kunnen communiceren.
+
+Tessa: 
