@@ -15,7 +15,7 @@ Hierbij de feedback die wij aan elkaar hebben gegeven:
 
 **Feedback aan Belkacem:**
 
-Tessa:  
+Tessa: Belkacem is vaak aanwezig en reageert altijd snel online. Wat minder ging is dat hij soms te langzaam werkte.
 
 Latoya: Bij Belkacem ging het goed dat hij heeft geprobeerd iets te maken zonder echte kennis. Ook was zijn aanwezigheid/beschikbaarheid goed en proactief. Echter kon hij eerder voor hulp vragen met zijn code waardoor hij te langzaam werkte.
 
@@ -23,10 +23,10 @@ Latoya: Bij Belkacem ging het goed dat hij heeft geprobeerd iets te maken zonder
 
 Belkacem: Tessa heeft goede inzicht waardoor ze van te voren al wist hoe ons website eruit zou moeten zien en dit ook duidelijk voor ons gemaakt. Wat minder goed ging is de communicatie toen ze ziek was.
 
-Latoya:
+Latoya: Tessa heeft aan het begin goed voor het team geplanned maar kon vaker communiceren online.
 
 **Feedback aan Latoya:**
 
 Belkacem: Latoya helpt andere teamleden altijd als zij om hulp vragen en heeft goed gewerkt aan de code. Toen Latoya ziek was kon zij wel vaker online aanwezig zijn om beter te kunnen communiceren.
 
-Tessa: 
+Tessa: Latoya help vaak met het maken van de planning en zorgt ervoor dat iedereen weet wat hij of zij moeten doen. Het negatieve was dat zij niet vaak communiceerde toen zij ziek was.
