@@ -15,7 +15,7 @@ Hierbij de feedback die wij aan elkaar hebben gegeven:
 
 **Feedback aan Belkacem:**
 
-Tessa: Belkacem is vaak aanwezig en reageert altijd snel online. Wat minder ging is dat hij soms te langzaam werkte.
+Tessa: Belkacem is vaak aanwezig en reageert altijd snel online. Wat minder goed ging is dat hij te langzaam werkte.
 
 Latoya: Bij Belkacem ging het goed dat hij heeft geprobeerd iets te maken zonder echte kennis. Ook was zijn aanwezigheid/beschikbaarheid goed en proactief. Echter kon hij eerder voor hulp vragen met zijn code waardoor hij te langzaam werkte.
 
